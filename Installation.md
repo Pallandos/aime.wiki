@@ -1,6 +1,6 @@
 # Windows
 
-## Compilation depuis le code source
+## Depuis le code source
 
 Si vous souhaitez compiler vous-même le programme à partir du code source, c'est tout à fait possible bien que **non recommandé**. Pour se faire, téléchargez la dernière *release* Windows disponible sous la forme d'un `.zip`.
 
