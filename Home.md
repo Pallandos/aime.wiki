@@ -11,3 +11,7 @@ Notre but est d'apporter une aide logicielle aux médecins dans leur tâche d'en
 ## Installation 
 
 AIME est disponible pour l'instant sur windows sous la forme d'un exécutable : voir [Installation](https://github.com/Pallandos/aime/wiki/Installation)
+
+## Compatibilité
+
+Il est important de noter que ce projet n'est compatible que avec une version très spécifique de comptes rendus médicaux. En effet le projet étant développé en relation avec hospital Clermont-Tonnerre à Brest, nous nous sommes basés sur leur système de compte rendu. Le programme ne peut donc pas reconnaitre d'autres types de compte rendus. 
