@@ -10,7 +10,7 @@ Ensuite décompressez la. Dans le nouveau dossier doivent se trouver les éléme
 
 ![image](https://github.com/user-attachments/assets/5ce87275-7d25-413c-9733-c331ba1fa89d)
 
-> **Ne touchez pas au dossier `AIME` et au fichier `lib`**
+> **Ne touchez pas au dossier `AIME` et au dossier `lib`**
 
 Vous pouvez placer le raccourci n'importe où sur votre machine, et lancer le programme depuis ce raccourci.
 
