@@ -8,11 +8,11 @@ Pour cela, téléchargez l'archive : [download](https://mega.nz/file/fbpRQZiJ#mU
 
 Ensuite décompressez la. Dans le nouveau dossier doivent se trouver les éléments suivants : 
 
-![image](https://github.com/user-attachments/assets/5ce87275-7d25-413c-9733-c331ba1fa89d)
+![image](https://github.com/user-attachments/assets/b28adf0b-a559-4358-8a7b-a6f8470f86fb)
 
-> **Ne touchez pas au dossier `AIME` et au dossier `lib`**
+> **Ne touchez ni au dossier `AIME` et ni au dossier `lib`**
 
-Vous pouvez placer le raccourci n'importe où sur votre machine, et lancer le programme depuis ce raccourci.
+Ensuite il faut créer un raccourci pour pouvoir lancer l'application. Pour cela, double cliquez sur `install.bat` : une commande va se lancer pour générer le raccourci. Une fois le raccourci généré, vous pouvez le placer où vous voulez.
 
 ## Depuis le code source (méthode complexe)
 
