@@ -4,7 +4,7 @@
 
 La manière la plus simple d'utiliser AIME sous windows est depuis un `.exe`. 
 
-Pour cela, téléchargez l'archive : [download](https://mega.nz/file/fbpRQZiJ#mUhmf5yCcIgbsCtG-CRqLto6WQlA4aarQ6tRkSCNXtI)
+Pour cela, téléchargez l'archive : [download](https://mega.nz/file/nTwRkYpZ#Z1qNP5Vq7kdyhwvn00Q64s5GkhkAWQrk-CstyCLSnS0)
 
 Ensuite décompressez la. Dans le nouveau dossier doivent se trouver les éléments suivants : 
 
