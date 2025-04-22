@@ -1,5 +1,7 @@
 Le projet **AIME** se base sur plusieurs modèles, bibliothèques et outils développés en open source. Nous avons utilisés 2 modèles : DrBERT-CASM2 et BioLORD-2023-M.
 
+La version Windows est disponible sous la forme d'un `.exe` qui est compilé à partir de la version code source disponible. Cette *compilation* a été réalisée avec [PyInstaller](#PyInstaller)
+
 ## DrBERT-CASM2
 
 Dans AIME, ce modèle réalise l'extraction des pathologies à partir du compte rendu d'hospitalisation.
@@ -34,3 +36,11 @@ Liens :
 - [BioLORD dataset](https://huggingface.co/datasets/FremyCompany/BioLORD-Dataset)
 - [Automatic Glossary of Clinical Terminology (AGCT)](https://huggingface.co/datasets/FremyCompany/AGCT-Dataset)
 - [FremyCompany](https://fremycompany.com/)
+
+## PyInstaller
+
+PyInstaller est une bibliothèque Python qui permet de rendre portable un programme. Elle réalise une sorte de compilation du projet et de toutes ses dépendances dans un simple fichier `.exe` (dans le cas de Windows) , ce qui permet de lancer l'ensemble sans avoir à installer Python ou les bibliothèques externes. 
+
+Liens :
+- [PyInstaller](https://pyinstaller.org/en/stable/)
+- [Code source](https://github.com/pyinstaller/pyinstaller)
